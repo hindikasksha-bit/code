@@ -7,7 +7,7 @@ import os
 
 # Sender and receiver
 sender_email = "hindikasksha@gmail.com"
-receiver_email = "usaidahmedaejaz@gmail.com"
+receiver_email = "usdahmajz@gmail.com"
 password = "fnek fzmx njai juaa"  # Gmail App Password (not your Gmail login)
 # fnek fzmx njai juaa
 

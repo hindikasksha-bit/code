@@ -4,44 +4,37 @@ from moviepy import *
 
 # === Paths ===
 video_pattern = "/workspace/ComfyUI/output/video/ComfyUI*.mp4"
-voice_path = "/workspace/auto/data/output.mp3"  # <-- updated voice path
-output_path = "/workspace/auto/data/final_short_video_with_transit.mp4"  # updated output path
+voice_path = "/workspace/auto/data/output.mp3"
+output_path = "/workspace/auto/data/final_short_video_with_transit.mp4"
 
-# Get all video clips and sort naturally
+# === Collect video clips ===
 video_files = natsorted(glob.glob(video_pattern))
 print("Videos found:", video_files)
 
-clips = []
-crossfade_duration = 0  # seconds
+if not video_files:
+    raise FileNotFoundError("No video files found in /workspace/ComfyUI/output/video/")
 
-# Load and prepare video clips
-for video_path in video_files:
-    clip = VideoFileClip(video_path)
-    clips.append(clip)
+clips = [VideoFileClip(v) for v in video_files]
 
-# Concatenate videos
-final_clip = concatenate_videoclips(clips, method="compose", padding=-crossfade_duration)
+# Concatenate video clips
+final_clip = concatenate_videoclips(clips, method="compose")
 
-# === Add voiceover ===
+# === Load voiceover ===
 audio = AudioFileClip(voice_path)
-
-# Calculate the duration difference
 audio_duration = audio.duration
 video_duration = final_clip.duration
 
-# If audio is longer, extend the video by holding the last frame
+# === Extend video if audio is longer ===
 if audio_duration > video_duration:
-    last_frame = final_clip.to_ImageClip(final_clip.get_frame(video_duration - 0.1))  # Take the last frame (just before the video ends)
-    last_frame = last_frame.set_duration(audio_duration - video_duration)  # Hold the last frame for the remaining time
-    last_frame = last_frame.set_audio(None)  # No audio for the last frame segment
-    
-    # Append the last frame to the final video
+    print(f"Audio ({audio_duration:.2f}s) is longer than video ({video_duration:.2f}s). Extending...")
+    last_frame_img = final_clip.get_frame(video_duration - 0.1)
+    last_frame = ImageClip(last_frame_img).with_duration(audio_duration - video_duration).with_audio(None)
     final_clip = concatenate_videoclips([final_clip, last_frame])
 
-# 🔹 Set audio
+# === Attach audio ===
 final_clip = final_clip.with_audio(audio)
 
-# Export final video
+# === Export final video ===
 final_clip.write_videofile(
     output_path,
     fps=24,
@@ -49,3 +42,5 @@ final_clip.write_videofile(
     audio_codec="aac",
     threads=4
 )
+
+print(f"✅ Final video exported to {output_path}")
