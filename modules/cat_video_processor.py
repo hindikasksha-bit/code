@@ -22,7 +22,7 @@ def add_bgm_only(input_video, music_path, output_video, bg_volume=0.5):
 # Example usage:
 add_bgm_only(
     input_video="/workspace/auto/data/final_short_video_with_transit.mp4",
-    music_path="/workspace/auto/meow_final.mp3",
+    music_path="/workspace/auto/data/meow_final.mp3",
     output_video="/workspace/auto/data/output_with_bgm.mp4",
     bg_volume=0.075  # Adjust BGM volume
 )

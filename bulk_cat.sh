@@ -4,7 +4,7 @@ set -e
 # Wrapper config
 WRAPPER_LOG="/workspace/auto/cat_wrapper.log"
 JSON_DIR="/workspace/auto/json_inputs"        # Folder containing multiple JSON files
-MAIN_PROMPT_JSON="/workspace/auto/data/cat_prompt.json"  # The file your workflow uses
+MAIN_PROMPT_JSON="/workspace/auto/data/cat_prompts.json"  # The file your workflow uses
 WORKFLOW_SCRIPT="/workspace/auto/cat.sh"         # Your existing cat workflow script
 
 # Colors
