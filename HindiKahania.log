@@ -1,54 +1,40 @@
 ============================================
-   🚀 Starting Cat Workflow
-   Timestamp: Wed Sep 10 18:41:09 UTC 2025
+   🚀 Starting Hindi Kahaniyan Workflow
+   Timestamp: Thu Sep 11 07:34:47 UTC 2025
 ============================================
-{'1': 'Wide alley shot: A semi-realistic fluffy orange tabby cat with expressive cartoon-like face and detailed fur, wearing a small glowing futuristic backpack. The cat discovers a swirling neon portal glowing in the shadows of a rainy cyberpunk city street.', '2': 'Close-up dramatic shot: A semi-realistic fluffy orange tabby cat reaches one paw curiously into the glowing portal. Its fur glows with reflections of swirling neon colors as holographic rain falls around, cinematic sci-fi atmosphere.', '3': 'Dynamic transition shot: A semi-realistic fluffy orange tabby cat floats inside a tunnel of glowing neon light streams. The cat’s eyes widen with exaggerated amazement as streaks of time and stars blur past, cinematic time travel sequence.', '4': 'Wide futuristic reveal shot: A semi-realistic fluffy orange tabby cat emerges from the portal into a sprawling neon future city with towering skyscrapers, flying cars, and glowing holograms. The cat looks tiny but amazed, tail raised in awe.', '5': 'Epic heroic finale: A semi-realistic fluffy orange tabby cat stands proudly on a futuristic rooftop, neon skyline stretching into infinity. The cat’s fur glows with reflected city lights as its silhouette faces the horizon, cinematic legendary vibe.'}
-▶️ Generating video 1: 3.00s (48 frames)
-✅ Sent to ComfyUI: {'prompt_id': '902320ec-17e3-4343-ae98-a70649ccab70', 'number': 42, 'node_errors': {}}
-▶️ Generating video 2: 3.00s (48 frames)
-✅ Sent to ComfyUI: {'prompt_id': '51b43428-9eff-447d-bfa4-4e1fc103af16', 'number': 43, 'node_errors': {}}
-▶️ Generating video 3: 3.00s (48 frames)
-✅ Sent to ComfyUI: {'prompt_id': '184a61a7-6815-400c-b2f3-f4233e17846f', 'number': 44, 'node_errors': {}}
-▶️ Generating video 4: 3.00s (48 frames)
-✅ Sent to ComfyUI: {'prompt_id': '005016cb-224b-49ce-9715-66f2b9cb079d', 'number': 45, 'node_errors': {}}
-▶️ Generating video 5: 3.00s (48 frames)
-✅ Sent to ComfyUI: {'prompt_id': 'accc20d6-2614-46ef-abbd-d4c738f2a3e3', 'number': 46, 'node_errors': {}}
-
-[1;32m[2025-09-10 18:46:39] [SUCCESS] All 5 videos generated![0m
-Videos found: ['/workspace/ComfyUI/output/video/ComfyUI_00001_.mp4', '/workspace/ComfyUI/output/video/ComfyUI_00002_.mp4', '/workspace/ComfyUI/output/video/ComfyUI_00003_.mp4', '/workspace/ComfyUI/output/video/ComfyUI_00004_.mp4', '/workspace/ComfyUI/output/video/ComfyUI_00005_.mp4']
-MoviePy - Building video /workspace/auto/data/final_short_video_with_transit.mp4.
-MoviePy - Writing video /workspace/auto/data/final_short_video_with_transit.mp4
-
-frame_index:   0%|          | 0/337 [00:00<?, ?it/s, now=None]frame_index:   1%|          | 3/337 [00:00<00:13, 25.51it/s, now=None]frame_index:   2%|▏         | 6/337 [00:00<00:12, 26.90it/s, now=None]frame_index:   3%|▎         | 9/337 [00:00<00:15, 20.77it/s, now=None]frame_index:   4%|▍         | 13/337 [00:00<00:12, 25.64it/s, now=None]frame_index:   5%|▍         | 16/337 [00:00<00:13, 23.82it/s, now=None]frame_index:   6%|▌         | 19/337 [00:00<00:12, 24.90it/s, now=None]frame_index:   7%|▋         | 23/337 [00:00<00:11, 27.93it/s, now=None]frame_index:   8%|▊         | 27/337 [00:01<00:10, 29.79it/s, now=None]frame_index:   9%|▉         | 31/337 [00:01<00:09, 31.53it/s, now=None]frame_index:  10%|█         | 35/337 [00:01<00:09, 33.32it/s, now=None]frame_index:  12%|█▏        | 39/337 [00:01<00:09, 32.19it/s, now=None]frame_index:  13%|█▎        | 43/337 [00:01<00:09, 31.56it/s, now=None]frame_index:  14%|█▍        | 47/337 [00:01<00:09, 31.32it/s, now=None]frame_index:  15%|█▌        | 51/337 [00:01<00:08, 33.00it/s, now=None]frame_index:  16%|█▋        | 55/337 [00:01<00:08, 32.49it/s, now=None]frame_index:  18%|█▊        | 59/337 [00:01<00:08, 32.99it/s, now=None]frame_index:  19%|█▊        | 63/337 [00:02<00:09, 30.33it/s, now=None]frame_index:  20%|█▉        | 67/337 [00:02<00:08, 30.29it/s, now=None]frame_index:  21%|██        | 71/337 [00:02<00:08, 31.26it/s, now=None]frame_index:  22%|██▏       | 75/337 [00:02<00:08, 30.51it/s, now=None]frame_index:  23%|██▎       | 79/337 [00:02<00:08, 32.24it/s, now=None]frame_index:  25%|██▍       | 83/337 [00:02<00:08, 31.38it/s, now=None]frame_index:  26%|██▌       | 87/337 [00:02<00:08, 30.61it/s, now=None]frame_index:  27%|██▋       | 91/337 [00:03<00:07, 32.00it/s, now=None]frame_index:  28%|██▊       | 95/337 [00:03<00:07, 32.29it/s, now=None]frame_index:  29%|██▉       | 99/337 [00:03<00:07, 30.34it/s, now=None]frame_index:  31%|███       | 103/337 [00:03<00:07, 31.68it/s, now=None]frame_index:  32%|███▏      | 107/337 [00:03<00:06, 32.94it/s, now=None]frame_index:  33%|███▎      | 111/337 [00:03<00:06, 33.21it/s, now=None]frame_index:  34%|███▍      | 115/337 [00:03<00:06, 33.33it/s, now=None]frame_index:  35%|███▌      | 119/337 [00:03<00:07, 29.46it/s, now=None]frame_index:  36%|███▋      | 123/337 [00:04<00:06, 30.82it/s, now=None]frame_index:  38%|███▊      | 127/337 [00:04<00:07, 27.86it/s, now=None]frame_index:  39%|███▉      | 131/337 [00:04<00:06, 30.13it/s, now=None]frame_index:  40%|████      | 135/337 [00:04<00:06, 31.40it/s, now=None]frame_index:  41%|████      | 139/337 [00:04<00:06, 29.32it/s, now=None]frame_index:  42%|████▏     | 143/337 [00:04<00:06, 31.24it/s, now=None]frame_index:  44%|████▎     | 147/337 [00:04<00:05, 32.71it/s, now=None]frame_index:  45%|████▍     | 151/337 [00:04<00:05, 33.78it/s, now=None]frame_index:  46%|████▌     | 155/337 [00:05<00:05, 34.10it/s, now=None]frame_index:  47%|████▋     | 159/337 [00:05<00:05, 32.58it/s, now=None]frame_index:  48%|████▊     | 163/337 [00:05<00:05, 33.44it/s, now=None]frame_index:  50%|████▉     | 167/337 [00:05<00:04, 34.79it/s, now=None]frame_index:  51%|█████     | 171/337 [00:05<00:04, 35.04it/s, now=None]frame_index:  52%|█████▏    | 175/337 [00:05<00:04, 34.94it/s, now=None]frame_index:  53%|█████▎    | 179/337 [00:05<00:04, 35.55it/s, now=None]frame_index:  54%|█████▍    | 183/337 [00:05<00:04, 35.66it/s, now=None]frame_index:  55%|█████▌    | 187/337 [00:05<00:04, 33.51it/s, now=None]frame_index:  57%|█████▋    | 191/337 [00:06<00:04, 34.37it/s, now=None]frame_index:  58%|█████▊    | 195/337 [00:06<00:04, 35.03it/s, now=None]frame_index:  59%|█████▉    | 199/337 [00:06<00:03, 35.63it/s, now=None]frame_index:  60%|██████    | 203/337 [00:06<00:03, 36.40it/s, now=None]frame_index:  61%|██████▏   | 207/337 [00:06<00:03, 35.68it/s, now=None]frame_index:  63%|██████▎   | 211/337 [00:06<00:03, 35.62it/s, now=None]frame_index:  64%|██████▍   | 215/337 [00:06<00:03, 32.06it/s, now=None]frame_index:  65%|██████▍   | 219/337 [00:06<00:03, 32.40it/s, now=None]frame_index:  66%|██████▌   | 223/337 [00:07<00:03, 32.88it/s, now=None]frame_index:  67%|██████▋   | 227/337 [00:07<00:03, 33.12it/s, now=None]frame_index:  69%|██████▊   | 231/337 [00:07<00:03, 31.88it/s, now=None]frame_index:  70%|██████▉   | 235/337 [00:07<00:03, 32.55it/s, now=None]frame_index:  71%|███████   | 239/337 [00:07<00:02, 32.89it/s, now=None]frame_index:  72%|███████▏  | 243/337 [00:07<00:02, 32.87it/s, now=None]frame_index:  73%|███████▎  | 247/337 [00:07<00:02, 31.29it/s, now=None]frame_index:  74%|███████▍  | 251/337 [00:07<00:02, 31.96it/s, now=None]frame_index:  76%|███████▌  | 255/337 [00:08<00:02, 32.50it/s, now=None]frame_index:  77%|███████▋  | 259/337 [00:08<00:02, 32.89it/s, now=None]frame_index:  78%|███████▊  | 263/337 [00:08<00:02, 30.74it/s, now=None]frame_index:  79%|███████▉  | 267/337 [00:08<00:02, 31.32it/s, now=None]frame_index:  80%|████████  | 271/337 [00:08<00:02, 32.10it/s, now=None]frame_index:  82%|████████▏ | 275/337 [00:08<00:01, 32.58it/s, now=None]frame_index:  83%|████████▎ | 279/337 [00:08<00:01, 30.17it/s, now=None]frame_index:  84%|████████▍ | 283/337 [00:08<00:01, 32.03it/s, now=None]frame_index:  85%|████████▌ | 287/337 [00:08<00:01, 33.77it/s, now=None]frame_index:  86%|████████▋ | 291/337 [00:09<00:01, 34.66it/s, now=None]frame_index:  88%|████████▊ | 295/337 [00:09<00:01, 35.41it/s, now=None]frame_index:  89%|████████▊ | 299/337 [00:09<00:01, 36.30it/s, now=None]frame_index:  90%|████████▉ | 303/337 [00:09<00:00, 36.32it/s, now=None]frame_index:  91%|█████████ | 307/337 [00:09<00:00, 34.16it/s, now=None]frame_index:  92%|█████████▏| 311/337 [00:09<00:00, 33.54it/s, now=None]frame_index:  93%|█████████▎| 315/337 [00:09<00:00, 34.21it/s, now=None]frame_index:  95%|█████████▍| 319/337 [00:09<00:00, 34.47it/s, now=None]frame_index:  96%|█████████▌| 323/337 [00:10<00:00, 33.68it/s, now=None]frame_index:  97%|█████████▋| 327/337 [00:10<00:00, 33.10it/s, now=None]frame_index:  98%|█████████▊| 331/337 [00:10<00:00, 34.07it/s, now=None]frame_index:  99%|█████████▉| 335/337 [00:10<00:00, 35.41it/s, now=None]                                                                        MoviePy - Done !
-MoviePy - video ready /workspace/auto/data/final_short_video_with_transit.mp4
-ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers
-  built with gcc 11 (Ubuntu 11.2.0-19ubuntu1)
-  configuration: --prefix=/usr --extra-version=0ubuntu0.22.04.1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --enable-pocketsphinx --enable-librsvg --enable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-shared
-  libavutil      56. 70.100 / 56. 70.100
-  libavcodec     58.134.100 / 58.134.100
-  libavformat    58. 76.100 / 58. 76.100
-  libavdevice    58. 13.100 / 58. 13.100
-  libavfilter     7.110.100 /  7.110.100
-  libswscale      5.  9.100 /  5.  9.100
-  libswresample   3.  9.100 /  3.  9.100
-  libpostproc    55.  9.100 / 55.  9.100
-Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/workspace/auto/data/final_short_video_with_transit.mp4':
-  Metadata:
-    major_brand     : isom
-    minor_version   : 512
-    compatible_brands: isomiso2avc1mp41
-    encoder         : Lavf61.1.100
-  Duration: 00:00:14.04, start: 0.000000, bitrate: 1671 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p, 544x960, 1669 kb/s, 24 fps, 24 tbr, 12288 tbn, 48 tbc (default)
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-      encoder         : Lavc61.3.100 libx264
-/workspace/auto/meow_final.mp3: No such file or directory
-Running FFmpeg command:
-ffmpeg -y -i "/workspace/auto/data/final_short_video_with_transit.mp4" -i "/workspace/auto/meow_final.mp3" -filter_complex "[1:a]volume=0.075[a]" -map 0:v -map "[a]" -c:v libx264 -preset veryfast -crf 18 -c:a aac -b:a 192k -shortest "/workspace/auto/data/output_with_bgm.mp4"
-✅ Email with attachments sent successfully!
-============================================
-   🎉 Cat Workflow Completed
-   Timestamp: Wed Sep 10 18:46:56 UTC 2025
-============================================
+किसान सूखे खेत में कुआँ खोद रहा था ।लेकिन पानी की एक बूँद भी नहीं निकली। किसान थक कर कुएँ के पास बैठ गया और रोने लगा। तभी अचानक कुआँ नीली रोशनी से चमकने लगा और उसमें से जादुई पानी फूट पड़ा। खेत हरा-भरा हो गया और रंग-बिरंगे फूल खिलने लगे, मानो खेत किसान से कह रहे हों – हमें लाइक करना मत भूलना! किसान फिर भी रो रहा था कि उसके पास बीज नहीं हैं। तभी आसमान से एक कबूतर उतरा और अपनी चोंच में सुनहरे बीज लेकर किसान के सामने रख दिए। किसान मुस्कुराने लगा और खुशी से खेत में बीज बोने लगा।
+✅ Audio saved to data/output.mp3
+🕒 Sentence-level timestamps saved to data/timestamps.json
+{
+  "images": {
+    "sentence_1": "An elderly Indian farmer with a round cheerful face, big mustache, wearing a spotless white dhoti and white turban, barefoot, with expressive wide eyes and exaggerated cartoon-style gestures, digging a well in a dry, dusty field under a bright sun, surrounded by cracked earth, Indian folklore cartoon style, vibrant colors, warm and hopeful atmosphere.",
+    "sentence_2": "An elderly Indian farmer with a round cheerful face, big mustache, wearing a spotless white dhoti and white turban, barefoot, with expressive wide eyes and exaggerated cartoon-style gestures, looking disappointed as he stands beside the well with dry ground all around, Indian folklore cartoon style, vibrant colors, a sense of melancholy in the air.",
+    "sentence_3": "An elderly Indian farmer with a round cheerful face, big mustache, wearing a spotless white dhoti and white turban, barefoot, with expressive wide eyes and exaggerated cartoon-style gestures, sitting on the edge of the well, tears rolling down his cheeks, gazing sadly into the empty well, Indian folklore cartoon style, vibrant colors, somber and emotional mood.",
+    "sentence_4": "An elderly Indian farmer with a round cheerful face, big mustache, wearing a spotless white dhoti and white turban, barefoot, with expressive wide eyes and exaggerated cartoon-style gestures, watching in awe as the well glows with blue light, magical water bursting forth, shimmering in the sunlight, surrounded by a sparkling atmosphere, Indian folklore cartoon style, colorful and enchanting.",
+    "sentence_5": "An elderly Indian farmer with a round cheerful face, big mustache, wearing a spotless white dhoti and white turban, barefoot, with expressive wide eyes and exaggerated cartoon-style gestures, amazed by the transformation of the field into a lush green paradise filled with vibrant flowers blooming all around, as if the flowers are playfully dancing and encouraging him, Indian folklore cartoon style, bright colors, joyful and magical ambiance.",
+    "sentence_6": "An elderly Indian farmer with a round cheerful face, big mustache, wearing a spotless white dhoti and white turban, barefoot, with expressive wide eyes and exaggerated cartoon-style gestures, looking despondent amidst the flourishing plants, holding his head in despair as he realizes he has no seeds, Indian folklore cartoon style, vibrant colors, an air of sadness lingering despite the blooming beauty.",
+    "sentence_7": "A bright green pigeon with a red beak, large round eyes, plump body, elegantly landing from the sky, holding a handful of golden seeds in its beak, gracefully hovering above the surprised farmer, surrounded by a magical glowing aura, Indian cartoon folklore style, colorful and enchanting scene.",
+    "sentence_8": "An elderly Indian farmer with a round cheerful face, big mustache, wearing a spotless white dhoti and white turban, barefoot, with expressive wide eyes and exaggerated cartoon-style gestures, smiling widely as he kneels in the lush green field, joyfully planting golden seeds into the rich soil, beaming with happiness under a bright blue sky, Indian folklore cartoon style, vibrant colors, full of joy and fulfillment."
+  },
+  "youtube": {
+    "title": "Magical Farmer's Journey 🌾 किसान की जादुई कहानी✨",
+    "description": "Is video mein dekhiye ek kisaan ki kahani, jo sukhe khet mein khoje uljhanon ka samna karta hai! Kya uski kahani mein aapko kuch jadoo nazar aayega? Dekhiye, samjhiye aur enjoy kijiye! 🌈 #Kisaan #Farmer #Kahani\n\nLike, Share, Subscribe for more!",
+    "tags": ["#magicalstory", "#किसान", "#farmer", "#folklore", "#जादू", "#hindi"]
+  }
+}
+▶️ Generating video 1: 2.50s (40 frames)
+✅ Sent to ComfyUI: {'prompt_id': 'd2da451a-a081-4d08-9e3b-9f20e3cb7904', 'number': 4, 'node_errors': {}}
+▶️ Generating video 2: 2.05s (33 frames)
+✅ Sent to ComfyUI: {'prompt_id': 'daabaa59-70a8-4e0f-92f9-a9f05b1566db', 'number': 5, 'node_errors': {}}
+▶️ Generating video 3: 4.23s (68 frames)
+✅ Sent to ComfyUI: {'prompt_id': '39949f98-bb76-4a53-9c40-55f0dffc58f6', 'number': 6, 'node_errors': {}}
+▶️ Generating video 4: 5.53s (89 frames)
+✅ Sent to ComfyUI: {'prompt_id': '722a15af-9824-4d93-ad6d-196a0375cc00', 'number': 7, 'node_errors': {}}
+▶️ Generating video 5: 8.33s (134 frames)
+✅ Sent to ComfyUI: {'prompt_id': '15f5824e-1e2f-4ff2-a4e2-3c759651c4ce', 'number': 8, 'node_errors': {}}
+▶️ Generating video 6: 3.33s (54 frames)
+✅ Sent to ComfyUI: {'prompt_id': '38239469-5187-4ff5-9ca0-46b64500f10b', 'number': 9, 'node_errors': {}}
+▶️ Generating video 7: 5.61s (90 frames)
+✅ Sent to ComfyUI: {'prompt_id': '46e7b299-4722-4277-b907-bdd8117f500c', 'number': 10, 'node_errors': {}}
+▶️ Generating video 8: 4.04s (65 frames)
+✅ Sent to ComfyUI: {'prompt_id': '563c19b0-38a6-4875-aa75-32bd44eb5402', 'number': 11, 'node_errors': {}}

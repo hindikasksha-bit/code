@@ -19,7 +19,7 @@ python modules/voice_silo.py >> "$LOGFILE" 2>&1
 
 # Step 2: Run image_prompt.py
 echo "[INFO] Running image_prompt.py..."
-python modules/image_prompt.py >> "$LOGFILE" 2>&1
+python modules/image_prompt_village.py >> "$LOGFILE" 2>&1
 
 # Step 3: Clean video directory
 echo "[INFO] Cleaning video directory..."
